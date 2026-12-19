@@ -1,0 +1,2 @@
+# SAP EWM source slice: read locally, never committed (SAP SE's code).
+*.abap
